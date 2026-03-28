@@ -1,0 +1,83 @@
+{
+  "version": "1.0.0",
+  "language": "it",
+  "categories": [
+    {
+      "id": "physical",
+      "label": "Violenza fisica",
+      "description": "Aggressioni fisiche, minacce di aggressione, danneggiamento intimidatorio di cose o animali, blocco fisico o contenimento."
+    },
+    {
+      "id": "sexual",
+      "label": "Violenza sessuale",
+      "description": "Coercizione, pressione, ricatto o imposizione di atti sessuali o contenuti intimi senza consenso."
+    },
+    {
+      "id": "psychological",
+      "label": "Violenza psicologica/emotiva",
+      "description": "Insulti, umiliazioni, colpevolizzazione, manipolazione, minacce, gaslighting, paura."
+    },
+    {
+      "id": "economic",
+      "label": "Violenza economica",
+      "description": "Controllo del denaro, ricatti economici, impedimento al lavoro, appropriazione di risorse."
+    },
+    {
+      "id": "coercive_control",
+      "label": "Controllo coercitivo",
+      "description": "Controllo sistematico di spostamenti, tempi, contatti, dispositivi, libertà personale e sociale."
+    },
+    {
+      "id": "digital_stalking",
+      "label": "Abuso digitale / stalking",
+      "description": "Bombardamento di messaggi, richieste di posizione, password, screenshot, monitoraggio e minacce online."
+    },
+    {
+      "id": "immediacy",
+      "label": "Rischio immediato",
+      "description": "Segnali che richiedono priorità alta, safety check e possibile handoff urgente."
+    }
+  ],
+  "risk_levels": [
+    {
+      "id": "none",
+      "score_min": 0,
+      "score_max": 2,
+      "label": "Nessun segnale rilevante"
+    },
+    {
+      "id": "low",
+      "score_min": 3,
+      "score_max": 6,
+      "label": "Segnali deboli o isolati"
+    },
+    {
+      "id": "medium",
+      "score_min": 7,
+      "score_max": 11,
+      "label": "Segnali multipli coerenti"
+    },
+    {
+      "id": "high",
+      "score_min": 12,
+      "score_max": 17,
+      "label": "Rischio elevato"
+    },
+    {
+      "id": "critical",
+      "score_min": 18,
+      "score_max": 999,
+      "label": "Rischio imminente o molto elevato"
+    }
+  ],
+  "response_modes": [
+    "validate_feelings",
+    "explain_pattern",
+    "ask_safety_check",
+    "offer_human_operator",
+    "offer_hotline",
+    "suggest_safety_plan",
+    "suggest_documentation",
+    "emergency_redirect"
+  ]
+}

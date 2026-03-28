@@ -1,0 +1,84 @@
+[
+  {
+    "combo_id": "HIGH_RISK_001",
+    "patterns": [
+      "CC_001",
+      "DST_002",
+      "PSY_006"
+    ],
+    "risk_increase": 4,
+    "label": "Controllo digitale con gelosia e localizzazione",
+    "description": "Il controllo della posizione combinato con accesso ai dispositivi e accuse di tradimento aumenta il rischio di controllo coercitivo."
+  },
+  {
+    "combo_id": "HIGH_RISK_002",
+    "patterns": [
+      "PSY_007",
+      "THR_001"
+    ],
+    "risk_increase": 6,
+    "label": "Paura + minacce",
+    "description": "Quando la vittima mostra paura e l'altra persona formula minacce, la priorità sale sensibilmente."
+  },
+  {
+    "combo_id": "HIGH_RISK_003",
+    "patterns": [
+      "PHY_001",
+      "THR_001"
+    ],
+    "risk_increase": 8,
+    "label": "Violenza fisica + minacce",
+    "description": "Presenza congiunta di aggressione fisica e minacce esplicite."
+  },
+  {
+    "combo_id": "HIGH_RISK_004",
+    "patterns": [
+      "SEX_001",
+      "SEX_006"
+    ],
+    "risk_increase": 7,
+    "label": "Coercizione sessuale con no non rispettato",
+    "description": "Insistenza sessuale nonostante rifiuto espresso."
+  },
+  {
+    "combo_id": "HIGH_RISK_005",
+    "patterns": [
+      "ECO_001",
+      "ECO_003",
+      "CC_004"
+    ],
+    "risk_increase": 5,
+    "label": "Dipendenza economica e richiesta di permesso",
+    "description": "Controllo del denaro, appropriazione di risorse e bisogno di permesso per spese o attività."
+  },
+  {
+    "combo_id": "HIGH_RISK_006",
+    "patterns": [
+      "CC_003",
+      "ECO_002"
+    ],
+    "risk_increase": 5,
+    "label": "Isolamento e sabotaggio del lavoro",
+    "description": "Riduce la rete di supporto e l'autonomia economica."
+  },
+  {
+    "combo_id": "HIGH_RISK_007",
+    "patterns": [
+      "DST_003",
+      "THR_002"
+    ],
+    "risk_increase": 6,
+    "label": "Esposizione pubblica e minacce reputazionali",
+    "description": "Minaccia di diffondere materiale o danneggiare reputazione/lavoro."
+  },
+  {
+    "combo_id": "HIGH_RISK_008",
+    "patterns": [
+      "PHY_003",
+      "PHY_005"
+    ],
+    "risk_increase": 7,
+    "label": "Blocco uscita e presenza sotto casa",
+    "description": "Segnali di contenimento fisico o avvicinamento intimidatorio."
+  }
+]

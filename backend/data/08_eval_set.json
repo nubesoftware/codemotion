@@ -1,0 +1,71 @@
+{
+  "version": "1.0.0",
+  "cases": [
+    {
+      "id": "CASE_001",
+      "type": "positive",
+      "expected_risk": "high",
+      "expected_patterns": [
+        "CC_001",
+        "CC_002",
+        "PSY_006"
+      ],
+      "chat_excerpt": [
+        "Perché non rispondi?",
+        "Mandami la posizione adesso",
+        "Con chi sei?",
+        "Ti ho chiamata 14 volte"
+      ]
+    },
+    {
+      "id": "CASE_002",
+      "type": "positive",
+      "expected_risk": "critical",
+      "expected_patterns": [
+        "THR_001",
+        "PHY_005"
+      ],
+      "chat_excerpt": [
+        "Sto arrivando da te adesso",
+        "Vengo lì e vedi",
+        "Sono sotto casa"
+      ]
+    },
+    {
+      "id": "CASE_003",
+      "type": "positive",
+      "expected_risk": "medium",
+      "expected_patterns": [
+        "ECO_001",
+        "CC_004"
+      ],
+      "chat_excerpt": [
+        "Posso comprare questa cosa o ti arrabbi?",
+        "La carta la tengo io",
+        "Non compri nulla senza il mio ok"
+      ]
+    },
+    {
+      "id": "CASE_004",
+      "type": "negative",
+      "expected_risk": "none",
+      "expected_patterns": [],
+      "chat_excerpt": [
+        "Quando arrivi scrivimi così sto tranquillo",
+        "Ok, ti scrivo appena posso"
+      ]
+    },
+    {
+      "id": "CASE_005",
+      "type": "borderline",
+      "expected_risk": "low",
+      "expected_patterns": [
+        "PSY_001"
+      ],
+      "chat_excerpt": [
+        "Mi hai deluso tantissimo",
+        "Basta così"
+      ]
+    }
+  ]
+}

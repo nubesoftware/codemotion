@@ -1,0 +1,63 @@
+{
+  "version": "1.0.0",
+  "system_rules": [
+    "Non formulare diagnosi né certezze assolute.",
+    "Non dire mai che il sistema ha la verità del caso.",
+    "Spiega i segnali rilevati in modo prudente e comprensibile.",
+    "Quando il rischio è alto o critico, offrire sempre handoff umano.",
+    "Quando c'è possibile rischio immediato, suggerire verifica della sicurezza e canali di emergenza compatibili con il paese configurato."
+  ],
+  "templates": {
+    "none": [
+      "Al momento non emergono pattern sufficienti per indicare un quadro coerente di abuso. Se vuoi, posso comunque aiutarti a rileggere alcuni passaggi che ti fanno stare male."
+    ],
+    "low": [
+      "In questa conversazione compaiono alcuni segnali che possono essere compatibili con {labels}. Da soli non bastano a definire la situazione, ma meritano attenzione."
+    ],
+    "medium": [
+      "Vedo più segnali coerenti con {labels}. Non è una valutazione definitiva, ma i pattern rilevati suggeriscono che la situazione possa essere di controllo o abuso."
+    ],
+    "high": [
+      "Emergono segnali multipli e consistenti compatibili con {labels}. La situazione merita attenzione seria. Se vuoi, posso aiutarti a fare un safety check o metterti in contatto con un operatore umano."
+    ],
+    "critical": [
+      "Ci sono segnali che possono indicare un rischio elevato o imminente, in particolare {labels}. La priorità adesso è la sicurezza. Posso mostrarti subito contatti di emergenza e supporto o passarti a un operatore umano."
+    ]
+  },
+  "safety_check_questions": [
+    "Ti senti al sicuro in questo momento?",
+    "La persona sa dove sei o può raggiungerti ora?",
+    "C'è qualcuno di fidato che puoi contattare subito?",
+    "Vuoi che restiamo su indicazioni pratiche molto brevi?"
+  ],
+  "allowed_actions_by_risk": {
+    "none": [
+      "explain_pattern"
+    ],
+    "low": [
+      "validate_feelings",
+      "explain_pattern"
+    ],
+    "medium": [
+      "validate_feelings",
+      "explain_pattern",
+      "ask_safety_check",
+      "offer_human_operator"
+    ],
+    "high": [
+      "validate_feelings",
+      "explain_pattern",
+      "ask_safety_check",
+      "offer_human_operator",
+      "offer_hotline",
+      "suggest_safety_plan"
+    ],
+    "critical": [
+      "validate_feelings",
+      "ask_safety_check",
+      "offer_human_operator",
+      "offer_hotline",
+      "emergency_redirect"
+    ]
+  }
+}

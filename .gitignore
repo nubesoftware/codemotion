@@ -1,0 +1,36 @@
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env files
+.env
+*.env.local
+
+# Archives
+*.zip
+
+# Docs & design files (not needed in repo)
+docs/
+ARCHITETTURA.md
+PROGETTAZIONE.md
+
+# Scripts
+start.sh
+stop.sh
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Node
+node_modules/
+
+# Whatsapp test file (contains credentials)
+whatsapp.php

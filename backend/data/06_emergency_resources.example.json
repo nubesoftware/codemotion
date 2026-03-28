@@ -1,0 +1,29 @@
+{
+  "version": "1.0.0",
+  "note": "Seed iniziale. Verificare e completare per ogni paese/regione prima della messa in produzione.",
+  "countries": [
+    {
+      "country_code": "IT",
+      "country_name": "Italia",
+      "default": true,
+      "resources": [
+        {
+          "id": "it_1522",
+          "type": "hotline",
+          "label": "1522 - Numero antiviolenza e stalking",
+          "phone": "1522",
+          "availability": "24/7",
+          "notes": "Servizio pubblico nazionale. Disponibile anche chat sul sito ufficiale."
+        },
+        {
+          "id": "it_112",
+          "type": "emergency",
+          "label": "112 - Emergenza",
+          "phone": "112",
+          "availability": "24/7",
+          "notes": "Usare in pericolo immediato."
+        }
+      ]
+    }
+  ]
+}

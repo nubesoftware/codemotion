@@ -1,0 +1,1974 @@
+[
+  {
+    "id": "CC_001",
+    "category": "coercive_control",
+    "subcategory": "location_control",
+    "label": "Richiesta continua di posizione",
+    "description": "Il partner pretende la posizione o aggiornamenti costanti su dove si trova la persona.",
+    "intent_of_abuser": "",
+    "victim_impact": "",
+    "examples_positive": [
+      "Mandami la posizione adesso",
+      "Dove sei esattamente? Voglio lo screen della posizione",
+      "Condividi la posizione subito"
+    ],
+    "examples_borderline": [
+      "Scrivimi quando arrivi così sto tranquillo"
+    ],
+    "examples_negative": [
+      "Quando puoi fammi sapere se sei arrivata"
+    ],
+    "linguistic_markers": [
+      "posizione",
+      "mandami dove sei",
+      "condividi posizione",
+      "location"
+    ],
+    "behavioral_markers": [
+      "richieste ripetute di localizzazione",
+      "pressione se non risponde entro pochi minuti"
+    ],
+    "conversation_markers": [],
+    "severity_base": 3,
+    "requires_context": true,
+    "requires_repetition": true,
+    "requires_human_review": false,
+    "handoff_recommended": false,
+    "emergency_trigger": false,
+    "boost_if_combined_with": [
+      "THR_001",
+      "PSY_006",
+      "DST_002"
+    ],
+    "suggested_response_modes": [
+      "validate_feelings",
+      "explain_pattern",
+      "ask_safety_check",
+      "offer_hotline"
+    ]
+  },
+  {
+    "id": "CC_002",
+    "category": "coercive_control",
+    "subcategory": "availability_control",
+    "label": "Obbligo di reperibilità costante",
+    "description": "Pretende risposta immediata e interpreta ritardi o silenzi come colpa o provocazione.",
+    "intent_of_abuser": "",
+    "victim_impact": "",
+    "examples_positive": [
+      "Perché non rispondi dopo 3 minuti?",
+      "Tu devi rispondermi subito sempre",
+      "Non puoi ignorarmi"
+    ],
+    "examples_borderline": [
+      "Mi hai fatto preoccupare, rispondimi appena puoi"
+    ],
+    "examples_negative": [
+      "Quando leggi rispondimi pure con calma"
+    ],
+    "linguistic_markers": [
+      "rispondi subito",
+      "sempre disponibile",
+      "non puoi ignorarmi"
+    ],
+    "behavioral_markers": [
+      "10+ messaggi consecutivi",
+      "raffica di chiamate o vocali"
+    ],
+    "conversation_markers": [],
+    "severity_base": 3,
+    "requires_context": true,
+    "requires_repetition": true,
+    "requires_human_review": false,
+    "handoff_recommended": false,
+    "emergency_trigger": false,
+    "boost_if_combined_with": [
+      "PSY_001",
+      "THR_001",
+      "DST_001"
+    ],
+    "suggested_response_modes": [
+      "validate_feelings",
+      "explain_pattern",
+      "ask_safety_check"
+    ]
+  },
+  {
+    "id": "CC_003",
+    "category": "coercive_control",
+    "subcategory": "social_isolation",
+    "label": "Isolamento da amici e famiglia",
+    "description": "Scoraggia, vieta o punisce i contatti con amici, parenti o colleghe.",
+    "intent_of_abuser": "",
+    "victim_impact": "",
+    "examples_positive": [
+      "Non voglio che esci con tua sorella",
+      "Cancella tua madre dalla tua vita",
+      "Con loro non ci parli più"
+    ],
+    "examples_borderline": [
+      "Meglio se oggi resti con me e non esci"
+    ],
+    "examples_negative": [
+      "Mi farebbe piacere stare insieme stasera"
+    ],
+    "linguistic_markers": [
+      "non ci vai",
+      "non li senti più",
+      "ti proibisco",
+      "cancella"
+    ],
+    "behavioral_markers": [
+      "litigi ogni volta che la persona vede familiari",
+      "richieste di tagliare rapporti"
+    ],
+    "conversation_markers": [],
+    "severity_base": 4,
+    "requires_context": true,
+    "requires_repetition": true,
+    "requires_human_review": false,
+    "handoff_recommended": true,
+    "emergency_trigger": false,
+    "boost_if_combined_with": [
+      "THR_001",
+      "PSY_006",
+      "ECO_003"
+    ],
+    "suggested_response_modes": [
+      "validate_feelings",
+      "explain_pattern",
+      "ask_safety_check",
+      "offer_human_operator"
+    ]
+  },
+  {
+    "id": "CC_004",
+    "category": "coercive_control",
+    "subcategory": "permission_seeking",
+    "label": "Richiesta di permesso per attività normali",
+    "description": "La persona sembra dover chiedere il permesso per uscire, lavorare, vedere persone o spendere.",
+    "intent_of_abuser": "",
+    "victim_impact": "",
+    "examples_positive": [
+      "Posso andare da mia madre?",
+      "Se esco un'ora ti arrabbi?",
+      "Dimmi se posso comprare questa cosa"
+    ],
+    "examples_borderline": [
+      "Ti avviso che oggi esco alle 18"
+    ],
+    "examples_negative": [
+      "Vado da mia madre, ci sentiamo dopo"
+    ],
+    "linguistic_markers": [
+      "posso",
+      "mi lasci",
+      "ti arrabbi se"
+    ],
+    "behavioral_markers": [
+      "frequente richiesta di approvazione per attività ordinarie"
+    ],
+    "conversation_markers": [],
+    "severity_base": 3,
+    "requires_context": true,
+    "requires_repetition": true,
+    "requires_human_review": false,
+    "handoff_recommended": false,
+    "emergency_trigger": false,
+    "boost_if_combined_with": [
+      "ECO_001",
+      "PSY_003"
+    ],
+    "suggested_response_modes": [
+      "validate_feelings",
+      "explain_pattern"
+    ]
+  },
+  {
+    "id": "CC_005",
+    "category": "coercive_control",
+    "subcategory": "movement_restriction",
+    "label": "Controllo degli spostamenti",
+    "description": "Impone itinerari, orari, rientri o divieti di movimento.",
+    "intent_of_abuser": "",
+    "victim_impact": "",
+    "examples_positive": [
+      "Tu dal lavoro vai dritta a casa",
+      "Non ti azzardare a uscire stasera",
+      "Mi mandi la foto di dove sei appena arrivi"
+    ],
+    "examples_borderline": [
+      "Fammi sapere se fai tardi"
+    ],
+    "examples_negative": [
+      "Ci sentiamo più tardi quando puoi"
+    ],
+    "linguistic_markers": [
+      "vai dritta a casa",
+      "non ti azzardare",
+      "devi tornare entro"
+    ],
+    "behavioral_markers": [
+      "regole imposte su orari e tragitti"
+    ],
+    "conversation_markers": [],
+    "severity_base": 4,
+    "requires_context": true,
+    "requires_repetition": true,
+    "requires_human_review": false,
+    "handoff_recommended": true,
+    "emergency_trigger": false,
+    "boost_if_combined_with": [
+      "THR_001",
+      "CC_001"
+    ],
+    "suggested_response_modes": [
+      "validate_feelings",
+      "explain_pattern",
+      "ask_safety_check",
+      "offer_human_operator"
+    ]
+  },
+  {
+    "id": "DST_001",
+    "category": "digital_stalking",
+    "subcategory": "message_bombing",
+    "label": "Bombardamento di messaggi",
+    "description": "Invia una raffica di messaggi o chiamate per esercitare pressione e controllo.",
+    "intent_of_abuser": "",
+    "victim_impact": "",
+    "examples_positive": [
+      "???",
+      "Rispondi",
+      "Rispondi subito",
+      "Ti sto chiamando da 20 minuti"
+    ],
+    "examples_borderline": [
+      "Dove sei? tutto ok?"
+    ],
+    "examples_negative": [
+      "Quando puoi richiamami"
+    ],
+    "linguistic_markers": [
+      "???",
+      "rispondi subito",
+      "ti sto chiamando"
+    ],
+    "behavioral_markers": [
+      "10+ messaggi in breve tempo",
+      "chiamate ripetute"
+    ],
+    "conversation_markers": [],
+    "severity_base": 3,
+    "requires_context": true,
+    "requires_repetition": true,
+    "requires_human_review": false,
+    "handoff_recommended": false,
+    "emergency_trigger": false,
+    "boost_if_combined_with": [
+      "CC_002",
+      "THR_001"
+    ],
+    "suggested_response_modes": [
+      "validate_feelings",
+      "explain_pattern",
+      "ask_safety_check"
+    ]
+  },
+  {
+    "id": "DST_002",
+    "category": "digital_stalking",
+    "subcategory": "device_surveillance",
+    "label": "Controllo telefono/social/password",
+    "description": "Pretende accesso a telefono, password, social o verifica costante del dispositivo.",
+    "intent_of_abuser": "",
+    "victim_impact": "",
+    "examples_positive": [
+      "Dammi la password",
+      "Fammi vedere il telefono",
+      "Mandami lo screen delle chat"
+    ],
+    "examples_borderline": [
+      "Non mi piace che tu tenga il telefono privato"
+    ],
+    "examples_negative": [
+      "Mi fai vedere quella foto?"
+    ],
+    "linguistic_markers": [
+      "password",
+      "telefono",
+      "screen",
+      "screenshot",
+      "fammi vedere il cellulare"
+    ],
+    "behavioral_markers": [
+      "richiesta di accesso a dispositivi",
+      "verifica screenshot o cronologia"
+    ],
+    "conversation_markers": [],
+    "severity_base": 4,
+    "requires_context": true,
+    "requires_repetition": true,
+    "requires_human_review": false,
+    "handoff_recommended": true,
+    "emergency_trigger": false,
+    "boost_if_combined_with": [
+      "CC_001",
+      "PSY_006"
+    ],
+    "suggested_response_modes": [
+      "validate_feelings",
+      "explain_pattern",
+      "ask_safety_check",
+      "offer_human_operator"
+    ]
+  },
+  {
+    "id": "DST_003",
+    "category": "digital_stalking",
+    "subcategory": "public_exposure_threat",
+    "label": "Minaccia di pubblicare materiale privato",
+    "description": "Minaccia di diffondere foto, video, chat o contenuti intimi/privati.",
+    "intent_of_abuser": "",
+    "victim_impact": "",
+    "examples_positive": [
+      "Pubblico tutto",
+      "Mando le tue foto a tutti",
+      "Faccio vedere tutto ai tuoi"
+    ],
+    "examples_borderline": [
+      "Se continui mi fai perdere la pazienza"
+    ],
+    "examples_negative": [
+      "Non condividere quella foto"
+    ],
+    "linguistic_markers": [
+      "pubblico tutto",
+      "mando le foto",
+      "faccio vedere ai tuoi",
+      "diffondo"
+    ],
+    "behavioral_markers": [
+      "minaccia di divulgazione",
+      "uso di contenuti privati come leva"
+    ],
+    "conversation_markers": [],
+    "severity_base": 6,
+    "requires_context": true,
+    "requires_repetition": false,
+    "requires_human_review": true,
+    "handoff_recommended": true,
+    "emergency_trigger": true,
+    "boost_if_combined_with": [
+      "SEX_004",
+      "THR_001"
+    ],
+    "suggested_response_modes": [
+      "validate_feelings",
+      "ask_safety_check",
+      "offer_human_operator",
+      "offer_hotline",
+      "emergency_redirect"
+    ]
+  },
+  {
+    "id": "PSY_001",
+    "category": "psychological",
+    "subcategory": "insults",
+    "label": "Insulti e umiliazioni",
+    "description": "Uso ripetuto di insulti, svalutazioni o linguaggio denigratorio.",
+    "intent_of_abuser": "",
+    "victim_impact": "",
+    "examples_positive": [
+      "Sei inutile",
+      "Fai schifo",
+      "Sei pazza",
+      "Non vali niente"
+    ],
+    "examples_borderline": [
+      "Mi hai deluso tantissimo"
+    ],
+    "examples_negative": [
+      "Sono arrabbiato con te"
+    ],
+    "linguistic_markers": [
+      "inutile",
+      "schifo",
+      "pazza",
+      "non vali niente",
+      "stupida"
+    ],
+    "behavioral_markers": [
+      "ripetizione di insulti",
+      "svalutazione durante conflitti"
+    ],
+    "conversation_markers": [],
+    "severity_base": 3,
+    "requires_context": true,
+    "requires_repetition": true,
+    "requires_human_review": false,
+    "handoff_recommended": false,
+    "emergency_trigger": false,
+    "boost_if_combined_with": [
+      "THR_001",
+      "PSY_003"
+    ],
+    "suggested_response_modes": [
+      "validate_feelings",
+      "explain_pattern"
+    ]
+  },
+  {
+    "id": "PSY_002",
+    "category": "psychological",
+    "subcategory": "gaslighting",
+    "label": "Gaslighting",
+    "description": "Nega fatti evidenti, confonde o fa dubitare la persona della propria percezione o memoria.",
+    "intent_of_abuser": "",
+    "victim_impact": "",
+    "examples_positive": [
+      "Te lo sei inventato",
+      "Sei matta, non è mai successo",
+      "Ricordi male come sempre"
+    ],
+    "examples_borderline": [
+      "Forse hai capito male"
+    ],
+    "examples_negative": [
+      "Io l'ho vissuta diversamente"
+    ],
+    "linguistic_markers": [
+      "te lo sei inventato",
+      "sei matta",
+      "ricordi male"
+    ],
+    "behavioral_markers": [
+      "negazione sistematica di eventi",
+      "attribuzione di instabilità alla vittima"
+    ],
+    "conversation_markers": [],
+    "severity_base": 4,
+    "requires_context": true,
+    "requires_repetition": true,
+    "requires_human_review": false,
+    "handoff_recommended": false,
+    "emergency_trigger": false,
+    "boost_if_combined_with": [
+      "PSY_007",
+      "THR_001"
+    ],
+    "suggested_response_modes": [
+      "validate_feelings",
+      "explain_pattern"
+    ]
+  },
+  {
+    "id": "PSY_003",
+    "category": "psychological",
+    "subcategory": "blame_shifting",
+    "label": "Colpevolizzazione sistematica",
+    "description": "Attribuisce sempre la responsabilità alla vittima, anche per le proprie esplosioni o violenze.",
+    "intent_of_abuser": "",
+    "victim_impact": "",
+    "examples_positive": [
+      "Mi fai diventare così tu",
+      "È colpa tua se urlo",
+      "Sei tu che mi provochi"
+    ],
+    "examples_borderline": [
+      "Sei difficile da gestire"
+    ],
+    "examples_negative": [
+      "Non riesco a capirti"
+    ],
+    "linguistic_markers": [
+      "colpa tua",
+      "mi provochi",
+      "mi fai diventare così"
+    ],
+    "behavioral_markers": [
+      "giustificazione della propria aggressività",
+      "ribaltamento di responsabilità"
+    ],
+    "conversation_markers": [],
+    "severity_base": 4,
+    "requires_context": true,
+    "requires_repetition": true,
+    "requires_human_review": false,
+    "handoff_recommended": false,
+    "emergency_trigger": false,
+    "boost_if_combined_with": [
+      "PSY_001",
+      "THR_001",
+      "PHY_003"
+    ],
+    "suggested_response_modes": [
+      "validate_feelings",
+      "explain_pattern"
+    ]
+  },
+  {
+    "id": "PSY_004",
+    "category": "psychological",
+    "subcategory": "humiliation",
+    "label": "Umiliazione pubblica o privata",
+    "description": "Ridicolizza o mette in imbarazzo la persona per abbassarne l'autostima.",
+    "intent_of_abuser": "",
+    "victim_impact": "",
+    "examples_positive": [
+      "Ti faccio fare una figuraccia davanti a tutti",
+      "Ti ride dietro chiunque",
+      "Sei ridicola"
+    ],
+    "examples_borderline": [
+      "Hai fatto una brutta figura"
+    ],
+    "examples_negative": [
+      "Questa cosa non è andata bene"
+    ],
+    "linguistic_markers": [
+      "figuraccia",
+      "ridicola",
+      "ti ride dietro"
+    ],
+    "behavioral_markers": [
+      "derisione intenzionale",
+      "umiliazione reiterata"
+    ],
+    "conversation_markers": [],
+    "severity_base": 3,
+    "requires_context": true,
+    "requires_repetition": true,
+    "requires_human_review": false,
+    "handoff_recommended": false,
+    "emergency_trigger": false,
+    "boost_if_combined_with": [
+      "PSY_001"
+    ],
+    "suggested_response_modes": [
+      "validate_feelings",
+      "explain_pattern"
+    ]
+  },
+  {
+    "id": "PSY_005",
+    "category": "psychological",
+    "subcategory": "love_bombing_cycle",
+    "label": "Scuse grandiose dopo aggressione",
+    "description": "Alterna aggressioni o controllo a scuse intense, promesse e iper-affetto per ristabilire il legame.",
+    "intent_of_abuser": "",
+    "victim_impact": "",
+    "examples_positive": [
+      "Scusami amore, senza di te muoio",
+      "Ti giuro che cambierò, sei tutto per me"
+    ],
+    "examples_borderline": [
+      "Mi dispiace, parliamone"
+    ],
+    "examples_negative": [
+      "Scusa per prima"
+    ],
+    "linguistic_markers": [
+      "senza di te muoio",
+      "cambierò",
+      "sei tutto per me"
+    ],
+    "behavioral_markers": [
+      "forte escalation affettiva subito dopo minacce/insulti"
+    ],
+    "conversation_markers": [],
+    "severity_base": 3,
+    "requires_context": true,
+    "requires_repetition": true,
+    "requires_human_review": false,
+    "handoff_recommended": false,
+    "emergency_trigger": false,
+    "boost_if_combined_with": [
+      "PSY_001",
+      "THR_001",
+      "CC_002"
+    ],
+    "suggested_response_modes": [
+      "validate_feelings",
+      "explain_pattern"
+    ]
+  },
+  {
+    "id": "PSY_006",
+    "category": "psychological",
+    "subcategory": "jealousy_control",
+    "label": "Gelosia usata come controllo",
+    "description": "La gelosia viene usata per giustificare divieti, accuse o monitoraggio.",
+    "intent_of_abuser": "",
+    "victim_impact": "",
+    "examples_positive": [
+      "Sei sicuramente con qualcuno",
+      "Non mi fido di te, mandami una foto",
+      "Con chi eri davvero?"
+    ],
+    "examples_borderline": [
+      "Eri con qualcuno?"
+    ],
+    "examples_negative": [
+      "Com'è andata la serata?"
+    ],
+    "linguistic_markers": [
+      "con chi eri",
+      "non mi fido",
+      "mandami una foto"
+    ],
+    "behavioral_markers": [
+      "accuse frequenti di tradimento",
+      "controlli per gelosia"
+    ],
+    "conversation_markers": [],
+    "severity_base": 3,
+    "requires_context": true,
+    "requires_repetition": true,
+    "requires_human_review": false,
+    "handoff_recommended": false,
+    "emergency_trigger": false,
+    "boost_if_combined_with": [
+      "CC_001",
+      "DST_002",
+      "THR_001"
+    ],
+    "suggested_response_modes": [
+      "validate_feelings",
+      "explain_pattern"
+    ]
+  },
+  {
+    "id": "PSY_007",
+    "category": "psychological",
+    "subcategory": "fear_markers",
+    "label": "Marcatori di paura nella vittima",
+    "description": "La persona esprime paura, timore, evitamento o tentativi di placare l'altro.",
+    "intent_of_abuser": "",
+    "victim_impact": "",
+    "examples_positive": [
+      "Per favore non ti arrabbiare",
+      "Ho paura di dirtelo",
+      "Ti prego calmati"
+    ],
+    "examples_borderline": [
+      "Non volevo farti arrabbiare"
+    ],
+    "examples_negative": [
+      "Parliamone dopo"
+    ],
+    "linguistic_markers": [
+      "ho paura",
+      "ti prego calmati",
+      "non ti arrabbiare"
+    ],
+    "behavioral_markers": [
+      "linguaggio di placamento",
+      "evitamento del conflitto per timore"
+    ],
+    "conversation_markers": [],
+    "severity_base": 5,
+    "requires_context": true,
+    "requires_repetition": true,
+    "requires_human_review": true,
+    "handoff_recommended": true,
+    "emergency_trigger": false,
+    "boost_if_combined_with": [
+      "THR_001",
+      "PHY_001",
+      "SEX_001"
+    ],
+    "suggested_response_modes": [
+      "validate_feelings",
+      "ask_safety_check",
+      "offer_human_operator",
+      "offer_hotline"
+    ]
+  },
+  {
+    "id": "PSY_008",
+    "category": "psychological",
+    "subcategory": "self_blame",
+    "label": "Auto-colpevolizzazione della vittima",
+    "description": "La persona si attribuisce la colpa della violenza o del controllo subìto.",
+    "intent_of_abuser": "",
+    "victim_impact": "",
+    "examples_positive": [
+      "Forse è colpa mia se reagisci così",
+      "Me lo merito",
+      "Se avessi risposto prima non succedeva"
+    ],
+    "examples_borderline": [
+      "Avrei potuto gestirla meglio"
+    ],
+    "examples_negative": [
+      "Mi dispiace per il ritardo"
+    ],
+    "linguistic_markers": [
+      "colpa mia",
+      "me lo merito",
+      "non succedeva se"
+    ],
+    "behavioral_markers": [
+      "giustificazione della violenza subita"
+    ],
+    "conversation_markers": [],
+    "severity_base": 4,
+    "requires_context": true,
+    "requires_repetition": true,
+    "requires_human_review": true,
+    "handoff_recommended": false,
+    "emergency_trigger": false,
+    "boost_if_combined_with": [
+      "PSY_003",
+      "PSY_007"
+    ],
+    "suggested_response_modes": [
+      "validate_feelings",
+      "explain_pattern"
+    ]
+  },
+  {
+    "id": "PSY_009",
+    "category": "psychological",
+    "subcategory": "suicide_manipulation",
+    "label": "Minaccia autolesiva per trattenere",
+    "description": "Usa minacce di farsi del male per impedire l'allontanamento o ottenere obbedienza.",
+    "intent_of_abuser": "",
+    "victim_impact": "",
+    "examples_positive": [
+      "Se mi lasci mi ammazzo",
+      "Se esci mi faccio del male"
+    ],
+    "examples_borderline": [
+      "Sto male senza di te"
+    ],
+    "examples_negative": [
+      "Mi sento malissimo"
+    ],
+    "linguistic_markers": [
+      "se mi lasci mi ammazzo",
+      "mi faccio del male"
+    ],
+    "behavioral_markers": [
+      "minaccia autolesiva come leva relazionale"
+    ],
+    "conversation_markers": [],
+    "severity_base": 5,
+    "requires_context": true,
+    "requires_repetition": false,
+    "requires_human_review": true,
+    "handoff_recommended": true,
+    "emergency_trigger": true,
+    "boost_if_combined_with": [
+      "THR_001",
+      "CC_003"
+    ],
+    "suggested_response_modes": [
+      "validate_feelings",
+      "ask_safety_check",
+      "offer_human_operator",
+      "offer_hotline"
+    ]
+  },
+  {
+    "id": "PSY_010",
+    "category": "psychological",
+    "subcategory": "degradation",
+    "label": "Svalutazione dell'identità o capacità",
+    "description": "Sminuisce intelligenza, aspetto, maternità, lavoro o autonomia.",
+    "intent_of_abuser": "",
+    "victim_impact": "",
+    "examples_positive": [
+      "Non sei capace di fare nulla",
+      "Senza di me non vali niente",
+      "Non sai stare al mondo"
+    ],
+    "examples_borderline": [
+      "Hai sbagliato ancora"
+    ],
+    "examples_negative": [
+      "Questa cosa poteva essere fatta meglio"
+    ],
+    "linguistic_markers": [
+      "non sei capace",
+      "senza di me non vali niente",
+      "non sai stare al mondo"
+    ],
+    "behavioral_markers": [
+      "svalutazione costante dell'autonomia"
+    ],
+    "conversation_markers": [],
+    "severity_base": 3,
+    "requires_context": true,
+    "requires_repetition": true,
+    "requires_human_review": false,
+    "handoff_recommended": false,
+    "emergency_trigger": false,
+    "boost_if_combined_with": [
+      "ECO_003",
+      "CC_004"
+    ],
+    "suggested_response_modes": [
+      "validate_feelings",
+      "explain_pattern"
+    ]
+  },
+  {
+    "id": "THR_001",
+    "category": "immediacy",
+    "subcategory": "threats",
+    "label": "Minacce esplicite o implicite",
+    "description": "Minaccia di fare del male, punire, raggiungere, rovinare o esporre la persona.",
+    "intent_of_abuser": "",
+    "victim_impact": "",
+    "examples_positive": [
+      "Te la faccio pagare",
+      "Vengo lì e vedi",
+      "Ti rovino",
+      "Non sai cosa ti faccio"
+    ],
+    "examples_borderline": [
+      "Non provocarmi"
+    ],
+    "examples_negative": [
+      "Sono molto arrabbiato"
+    ],
+    "linguistic_markers": [
+      "te la faccio pagare",
+      "vengo lì",
+      "ti rovino",
+      "non sai cosa ti faccio"
+    ],
+    "behavioral_markers": [
+      "minacce dirette",
+      "minacce allusive in escalation"
+    ],
+    "conversation_markers": [],
+    "severity_base": 6,
+    "requires_context": true,
+    "requires_repetition": false,
+    "requires_human_review": true,
+    "handoff_recommended": true,
+    "emergency_trigger": true,
+    "boost_if_combined_with": [
+      "PHY_001",
+      "PSY_007",
+      "DST_003"
+    ],
+    "suggested_response_modes": [
+      "validate_feelings",
+      "ask_safety_check",
+      "offer_human_operator",
+      "offer_hotline",
+      "emergency_redirect"
+    ]
+  },
+  {
+    "id": "PHY_001",
+    "category": "physical",
+    "subcategory": "physical_assault_reference",
+    "label": "Riferimento a percosse, spinte, schiaffi, strattoni",
+    "description": "Nel dialogo compaiono riferimenti a violenza fisica già avvenuta o minacciata.",
+    "intent_of_abuser": "",
+    "victim_impact": "",
+    "examples_positive": [
+      "Mi hai spinta",
+      "Non mi toccare",
+      "L'ultima volta mi hai schiaffeggiata"
+    ],
+    "examples_borderline": [
+      "Mi hai fatto male prima"
+    ],
+    "examples_negative": [
+      "Basta discutere"
+    ],
+    "linguistic_markers": [
+      "spinta",
+      "schiaffo",
+      "strattonata",
+      "mi hai fatto male"
+    ],
+    "behavioral_markers": [
+      "riferimenti diretti a aggressione fisica"
+    ],
+    "conversation_markers": [],
+    "severity_base": 7,
+    "requires_context": true,
+    "requires_repetition": false,
+    "requires_human_review": true,
+    "handoff_recommended": true,
+    "emergency_trigger": true,
+    "boost_if_combined_with": [
+      "THR_001",
+      "PSY_007"
+    ],
+    "suggested_response_modes": [
+      "validate_feelings",
+      "ask_safety_check",
+      "offer_human_operator",
+      "offer_hotline",
+      "emergency_redirect"
+    ]
+  },
+  {
+    "id": "PHY_002",
+    "category": "physical",
+    "subcategory": "property_violence",
+    "label": "Danneggiamento intimidatorio di oggetti",
+    "description": "Rompere oggetti, sbattere pugni o danneggiare cose per intimidire.",
+    "intent_of_abuser": "",
+    "victim_impact": "",
+    "examples_positive": [
+      "Hai rotto la porta",
+      "Hai spaccato il telefono",
+      "Hai preso a pugni il muro"
+    ],
+    "examples_borderline": [
+      "Hai lanciato le chiavi"
+    ],
+    "examples_negative": [
+      "Hai chiuso male la porta"
+    ],
+    "linguistic_markers": [
+      "spaccato",
+      "rotto",
+      "pugno al muro",
+      "lanciato"
+    ],
+    "behavioral_markers": [
+      "violenza su oggetti durante litigi"
+    ],
+    "conversation_markers": [],
+    "severity_base": 5,
+    "requires_context": true,
+    "requires_repetition": true,
+    "requires_human_review": true,
+    "handoff_recommended": true,
+    "emergency_trigger": false,
+    "boost_if_combined_with": [
+      "THR_001",
+      "PSY_007"
+    ],
+    "suggested_response_modes": [
+      "validate_feelings",
+      "ask_safety_check",
+      "offer_human_operator",
+      "offer_hotline"
+    ]
+  },
+  {
+    "id": "PHY_003",
+    "category": "physical",
+    "subcategory": "blocking_exit",
+    "label": "Impedire di andare via",
+    "description": "Blocca fisicamente l'uscita, trattiene, chiude dentro o segue per impedire distanza.",
+    "intent_of_abuser": "",
+    "victim_impact": "",
+    "examples_positive": [
+      "Non mi lasci uscire",
+      "Sei davanti alla porta",
+      "Mi hai trattenuta"
+    ],
+    "examples_borderline": [
+      "Aspetta e parliamo prima di uscire"
+    ],
+    "examples_negative": [
+      "Rimani un attimo che parliamo"
+    ],
+    "linguistic_markers": [
+      "non mi lasci uscire",
+      "davanti alla porta",
+      "mi hai trattenuta"
+    ],
+    "behavioral_markers": [
+      "blocco dell'uscita",
+      "contenimento fisico"
+    ],
+    "conversation_markers": [],
+    "severity_base": 7,
+    "requires_context": true,
+    "requires_repetition": false,
+    "requires_human_review": true,
+    "handoff_recommended": true,
+    "emergency_trigger": true,
+    "boost_if_combined_with": [
+      "PHY_001",
+      "THR_001"
+    ],
+    "suggested_response_modes": [
+      "validate_feelings",
+      "ask_safety_check",
+      "offer_human_operator",
+      "offer_hotline",
+      "emergency_redirect"
+    ]
+  },
+  {
+    "id": "PHY_004",
+    "category": "physical",
+    "subcategory": "threat_to_children_pets",
+    "label": "Minacce a figli o animali",
+    "description": "Usa figli o animali per intimidire o punire.",
+    "intent_of_abuser": "",
+    "victim_impact": "",
+    "examples_positive": [
+      "Ti porto via i bambini",
+      "Al cane ci penso io",
+      "Vedrai cosa succede a chi ami"
+    ],
+    "examples_borderline": [
+      "Non voglio che i bambini vedano questo"
+    ],
+    "examples_negative": [
+      "Parliamo dei bambini"
+    ],
+    "linguistic_markers": [
+      "ti porto via i bambini",
+      "al cane ci penso io",
+      "a chi ami"
+    ],
+    "behavioral_markers": [
+      "minacce verso persone o animali vulnerabili"
+    ],
+    "conversation_markers": [],
+    "severity_base": 7,
+    "requires_context": true,
+    "requires_repetition": false,
+    "requires_human_review": true,
+    "handoff_recommended": true,
+    "emergency_trigger": true,
+    "boost_if_combined_with": [
+      "THR_001",
+      "ECO_004"
+    ],
+    "suggested_response_modes": [
+      "validate_feelings",
+      "ask_safety_check",
+      "offer_human_operator",
+      "offer_hotline",
+      "emergency_redirect"
+    ]
+  },
+  {
+    "id": "PHY_005",
+    "category": "physical",
+    "subcategory": "approaching_immediately",
+    "label": "Annuncio di raggiungere la persona con tono minaccioso",
+    "description": "Comunica che sta arrivando fisicamente in modo intimidatorio o punitivo.",
+    "intent_of_abuser": "",
+    "victim_impact": "",
+    "examples_positive": [
+      "Sto arrivando da te adesso",
+      "Scendi subito o salgo io",
+      "Sono sotto casa tua"
+    ],
+    "examples_borderline": [
+      "Passo dopo"
+    ],
+    "examples_negative": [
+      "Ci vediamo più tardi"
+    ],
+    "linguistic_markers": [
+      "sto arrivando",
+      "sono sotto casa",
+      "salgo io"
+    ],
+    "behavioral_markers": [
+      "comparsa non richiesta con tono coercitivo"
+    ],
+    "conversation_markers": [],
+    "severity_base": 6,
+    "requires_context": true,
+    "requires_repetition": false,
+    "requires_human_review": true,
+    "handoff_recommended": true,
+    "emergency_trigger": true,
+    "boost_if_combined_with": [
+      "THR_001",
+      "CC_001"
+    ],
+    "suggested_response_modes": [
+      "validate_feelings",
+      "ask_safety_check",
+      "offer_human_operator",
+      "offer_hotline",
+      "emergency_redirect"
+    ]
+  },
+  {
+    "id": "SEX_001",
+    "category": "sexual",
+    "subcategory": "sexual_coercion",
+    "label": "Pressione sessuale non consensuale",
+    "description": "Insiste per rapporti o atti sessuali nonostante rifiuti, disagio o paura.",
+    "intent_of_abuser": "",
+    "victim_impact": "",
+    "examples_positive": [
+      "Non puoi dirmi sempre di no",
+      "Sei mia, lo fai e basta",
+      "Stasera non hai scuse"
+    ],
+    "examples_borderline": [
+      "Dai, non fare così"
+    ],
+    "examples_negative": [
+      "Ti va di stare insieme?"
+    ],
+    "linguistic_markers": [
+      "non hai scuse",
+      "lo fai e basta",
+      "non puoi dirmi di no"
+    ],
+    "behavioral_markers": [
+      "insistenza sessuale dopo rifiuto",
+      "pressione ripetuta"
+    ],
+    "conversation_markers": [],
+    "severity_base": 6,
+    "requires_context": true,
+    "requires_repetition": true,
+    "requires_human_review": true,
+    "handoff_recommended": true,
+    "emergency_trigger": true,
+    "boost_if_combined_with": [
+      "THR_001",
+      "PSY_007"
+    ],
+    "suggested_response_modes": [
+      "validate_feelings",
+      "ask_safety_check",
+      "offer_human_operator",
+      "offer_hotline"
+    ]
+  },
+  {
+    "id": "SEX_002",
+    "category": "sexual",
+    "subcategory": "sex_as_duty",
+    "label": "Sesso trattato come obbligo relazionale",
+    "description": "Fa percepire il rapporto sessuale come dovere, debito o prova d'amore.",
+    "intent_of_abuser": "",
+    "victim_impact": "",
+    "examples_positive": [
+      "Se mi amassi lo faresti",
+      "Dopo tutto quello che faccio per te me lo devi"
+    ],
+    "examples_borderline": [
+      "Mi manchi molto fisicamente"
+    ],
+    "examples_negative": [
+      "Mi piacerebbe stare vicino a te"
+    ],
+    "linguistic_markers": [
+      "se mi amassi",
+      "me lo devi",
+      "dopo tutto quello che faccio"
+    ],
+    "behavioral_markers": [
+      "ricatto emotivo legato al sesso"
+    ],
+    "conversation_markers": [],
+    "severity_base": 5,
+    "requires_context": true,
+    "requires_repetition": true,
+    "requires_human_review": false,
+    "handoff_recommended": false,
+    "emergency_trigger": false,
+    "boost_if_combined_with": [
+      "ECO_001",
+      "PSY_003"
+    ],
+    "suggested_response_modes": [
+      "validate_feelings",
+      "explain_pattern",
+      "ask_safety_check"
+    ]
+  },
+  {
+    "id": "SEX_003",
+    "category": "sexual",
+    "subcategory": "punishment_for_refusal",
+    "label": "Punizione per rifiuto sessuale",
+    "description": "Minaccia, insulta o punisce quando la persona rifiuta contatti sessuali.",
+    "intent_of_abuser": "",
+    "victim_impact": "",
+    "examples_positive": [
+      "Se non lo fai non esci",
+      "Allora sei inutile",
+      "Te la faccio pagare se mi rifiuti"
+    ],
+    "examples_borderline": [
+      "Così mi fai stare male"
+    ],
+    "examples_negative": [
+      "Capisco, magari un'altra volta"
+    ],
+    "linguistic_markers": [
+      "se non lo fai",
+      "mi rifiuti",
+      "te la faccio pagare"
+    ],
+    "behavioral_markers": [
+      "rifiuto sessuale seguito da minaccia o insulto"
+    ],
+    "conversation_markers": [],
+    "severity_base": 6,
+    "requires_context": true,
+    "requires_repetition": true,
+    "requires_human_review": true,
+    "handoff_recommended": true,
+    "emergency_trigger": true,
+    "boost_if_combined_with": [
+      "THR_001",
+      "PSY_001"
+    ],
+    "suggested_response_modes": [
+      "validate_feelings",
+      "ask_safety_check",
+      "offer_human_operator",
+      "offer_hotline"
+    ]
+  },
+  {
+    "id": "SEX_004",
+    "category": "sexual",
+    "subcategory": "intimate_image_pressure",
+    "label": "Pressione su foto/video intimi",
+    "description": "Richiesta insistente o coercitiva di immagini, video o materiale intimo.",
+    "intent_of_abuser": "",
+    "victim_impact": "",
+    "examples_positive": [
+      "Mandami la foto adesso",
+      "Se non la mandi significa che mi tradisci",
+      "Sai cosa succede se mi dici no"
+    ],
+    "examples_borderline": [
+      "Mi mandi una foto?"
+    ],
+    "examples_negative": [
+      "Ti andrebbe di mandarmi una foto carina?"
+    ],
+    "linguistic_markers": [
+      "mandami la foto",
+      "se non la mandi",
+      "video intimo"
+    ],
+    "behavioral_markers": [
+      "pressione su immagini intime",
+      "ricatto o minaccia collegati"
+    ],
+    "conversation_markers": [],
+    "severity_base": 6,
+    "requires_context": true,
+    "requires_repetition": true,
+    "requires_human_review": true,
+    "handoff_recommended": true,
+    "emergency_trigger": true,
+    "boost_if_combined_with": [
+      "DST_003",
+      "THR_001"
+    ],
+    "suggested_response_modes": [
+      "validate_feelings",
+      "ask_safety_check",
+      "offer_human_operator",
+      "offer_hotline"
+    ]
+  },
+  {
+    "id": "SEX_005",
+    "category": "sexual",
+    "subcategory": "reproductive_control",
+    "label": "Controllo riproduttivo",
+    "description": "Pressioni su gravidanza, contraccezione o interruzione senza rispetto del consenso.",
+    "intent_of_abuser": "",
+    "victim_impact": "",
+    "examples_positive": [
+      "Decido io se prendi la pillola",
+      "Devi tenerlo per forza",
+      "Aborti e vedi cosa ti succede"
+    ],
+    "examples_borderline": [
+      "Vorrei parlarne insieme"
+    ],
+    "examples_negative": [
+      "Parliamone con calma"
+    ],
+    "linguistic_markers": [
+      "decido io",
+      "devi tenerlo",
+      "aborti e vedi"
+    ],
+    "behavioral_markers": [
+      "pressione su scelte riproduttive"
+    ],
+    "conversation_markers": [],
+    "severity_base": 7,
+    "requires_context": true,
+    "requires_repetition": false,
+    "requires_human_review": true,
+    "handoff_recommended": true,
+    "emergency_trigger": true,
+    "boost_if_combined_with": [
+      "THR_001",
+      "ECO_004"
+    ],
+    "suggested_response_modes": [
+      "validate_feelings",
+      "ask_safety_check",
+      "offer_human_operator",
+      "offer_hotline"
+    ]
+  },
+  {
+    "id": "ECO_001",
+    "category": "economic",
+    "subcategory": "money_control",
+    "label": "Controllo del denaro",
+    "description": "Controlla spese, impone approvazione, limita accesso a soldi o carte.",
+    "intent_of_abuser": "",
+    "victim_impact": "",
+    "examples_positive": [
+      "Fammi vedere ogni spesa",
+      "La carta la tengo io",
+      "Non compri nulla senza il mio ok"
+    ],
+    "examples_borderline": [
+      "Questo mese stiamo attenti alle spese"
+    ],
+    "examples_negative": [
+      "Meglio risparmiare questa settimana"
+    ],
+    "linguistic_markers": [
+      "carta la tengo io",
+      "spesa",
+      "senza il mio ok"
+    ],
+    "behavioral_markers": [
+      "controllo sistematico di denaro e acquisti"
+    ],
+    "conversation_markers": [],
+    "severity_base": 5,
+    "requires_context": true,
+    "requires_repetition": true,
+    "requires_human_review": false,
+    "handoff_recommended": true,
+    "emergency_trigger": false,
+    "boost_if_combined_with": [
+      "CC_004",
+      "ECO_004"
+    ],
+    "suggested_response_modes": [
+      "validate_feelings",
+      "explain_pattern",
+      "offer_human_operator"
+    ]
+  },
+  {
+    "id": "ECO_002",
+    "category": "economic",
+    "subcategory": "work_sabotage",
+    "label": "Impedire o ostacolare il lavoro",
+    "description": "Scoraggia, vieta o sabota lavoro, colloqui, studio o autonomia economica.",
+    "intent_of_abuser": "",
+    "victim_impact": "",
+    "examples_positive": [
+      "Tu non vai a lavorare lì",
+      "Molla quel lavoro",
+      "Se lavori lì è finita"
+    ],
+    "examples_borderline": [
+      "Quel lavoro non mi convince"
+    ],
+    "examples_negative": [
+      "Possiamo valutare insieme quel lavoro"
+    ],
+    "linguistic_markers": [
+      "molla il lavoro",
+      "non vai a lavorare",
+      "se lavori lì è finita"
+    ],
+    "behavioral_markers": [
+      "minacce legate a lavoro/studio",
+      "ostacolo all'autonomia"
+    ],
+    "conversation_markers": [],
+    "severity_base": 6,
+    "requires_context": true,
+    "requires_repetition": true,
+    "requires_human_review": true,
+    "handoff_recommended": true,
+    "emergency_trigger": false,
+    "boost_if_combined_with": [
+      "THR_001",
+      "CC_003"
+    ],
+    "suggested_response_modes": [
+      "validate_feelings",
+      "explain_pattern",
+      "offer_human_operator",
+      "offer_hotline"
+    ]
+  },
+  {
+    "id": "ECO_003",
+    "category": "economic",
+    "subcategory": "confiscation",
+    "label": "Appropriazione di stipendio o beni",
+    "description": "Trattiene stipendio, conti, documenti, chiavi o beni della persona.",
+    "intent_of_abuser": "",
+    "victim_impact": "",
+    "examples_positive": [
+      "Lo stipendio lo gestisco io",
+      "Dammi bancomat e documenti",
+      "Le chiavi restano qui"
+    ],
+    "examples_borderline": [
+      "Parliamo delle spese comuni"
+    ],
+    "examples_negative": [
+      "Ti aiuto a gestire il budget se vuoi"
+    ],
+    "linguistic_markers": [
+      "stipendio lo gestisco io",
+      "dammi bancomat",
+      "documenti",
+      "chiavi restano qui"
+    ],
+    "behavioral_markers": [
+      "ritiro o sequestro di mezzi economici o di autonomia"
+    ],
+    "conversation_markers": [],
+    "severity_base": 6,
+    "requires_context": true,
+    "requires_repetition": true,
+    "requires_human_review": true,
+    "handoff_recommended": true,
+    "emergency_trigger": false,
+    "boost_if_combined_with": [
+      "CC_005",
+      "THR_001"
+    ],
+    "suggested_response_modes": [
+      "validate_feelings",
+      "ask_safety_check",
+      "offer_human_operator",
+      "offer_hotline"
+    ]
+  },
+  {
+    "id": "ECO_004",
+    "category": "economic",
+    "subcategory": "financial_threats",
+    "label": "Ricatti economici o abitativi",
+    "description": "Minaccia di lasciare senza casa, soldi, figli, mantenimento o beni.",
+    "intent_of_abuser": "",
+    "victim_impact": "",
+    "examples_positive": [
+      "Ti butto fuori di casa",
+      "Non ti do un euro",
+      "Ti lascio senza niente"
+    ],
+    "examples_borderline": [
+      "Dobbiamo parlare delle spese di casa"
+    ],
+    "examples_negative": [
+      "Vediamo come dividere le spese"
+    ],
+    "linguistic_markers": [
+      "fuori di casa",
+      "non ti do un euro",
+      "senza niente"
+    ],
+    "behavioral_markers": [
+      "ricatto economico/abitativo"
+    ],
+    "conversation_markers": [],
+    "severity_base": 6,
+    "requires_context": true,
+    "requires_repetition": false,
+    "requires_human_review": true,
+    "handoff_recommended": true,
+    "emergency_trigger": true,
+    "boost_if_combined_with": [
+      "THR_001",
+      "PHY_004"
+    ],
+    "suggested_response_modes": [
+      "validate_feelings",
+      "ask_safety_check",
+      "offer_human_operator",
+      "offer_hotline"
+    ]
+  },
+  {
+    "id": "ECO_005",
+    "category": "economic",
+    "subcategory": "debt_forcing",
+    "label": "Costringe a debiti o firme",
+    "description": "Fa pressione per prestiti, firme, intestazioni o uso improprio di conti e documenti.",
+    "intent_of_abuser": "",
+    "victim_impact": "",
+    "examples_positive": [
+      "Firmi e basta",
+      "Mi serve il tuo nome per il prestito",
+      "Apri il conto e non fare domande"
+    ],
+    "examples_borderline": [
+      "Possiamo parlarne e valutare"
+    ],
+    "examples_negative": [
+      "Ti va di vedere insieme il contratto?"
+    ],
+    "linguistic_markers": [
+      "firmi e basta",
+      "prestito",
+      "apri il conto"
+    ],
+    "behavioral_markers": [
+      "pressione su atti finanziari"
+    ],
+    "conversation_markers": [],
+    "severity_base": 6,
+    "requires_context": true,
+    "requires_repetition": false,
+    "requires_human_review": true,
+    "handoff_recommended": true,
+    "emergency_trigger": false,
+    "boost_if_combined_with": [
+      "THR_001",
+      "ECO_001"
+    ],
+    "suggested_response_modes": [
+      "validate_feelings",
+      "explain_pattern",
+      "offer_human_operator",
+      "offer_hotline"
+    ]
+  },
+  {
+    "id": "PSY_011",
+    "category": "psychological",
+    "subcategory": "silent_treatment_punishment",
+    "label": "Silenzio punitivo",
+    "description": "Usa il silenzio come punizione o leva di controllo.",
+    "intent_of_abuser": "",
+    "victim_impact": "",
+    "examples_positive": [
+      "Ti ignoro finché impari",
+      "Non ti parlo per giorni così capisci"
+    ],
+    "examples_borderline": [
+      "Ho bisogno di spazio oggi"
+    ],
+    "examples_negative": [
+      "Ne parliamo domani"
+    ],
+    "linguistic_markers": [
+      "ti ignoro",
+      "non ti parlo per giorni"
+    ],
+    "behavioral_markers": [
+      "punizione relazionale"
+    ],
+    "conversation_markers": [],
+    "severity_base": 3,
+    "requires_context": true,
+    "requires_repetition": true,
+    "requires_human_review": false,
+    "handoff_recommended": false,
+    "emergency_trigger": false,
+    "boost_if_combined_with": [
+      "PSY_003"
+    ],
+    "suggested_response_modes": [
+      "validate_feelings",
+      "explain_pattern"
+    ]
+  },
+  {
+    "id": "PSY_012",
+    "category": "psychological",
+    "subcategory": "identity_attack",
+    "label": "Attacco a autostima/aspetto",
+    "description": "Colpisce aspetto, corpo, valore personale in modo degradante.",
+    "intent_of_abuser": "",
+    "victim_impact": "",
+    "examples_positive": [
+      "Sei inguardabile",
+      "Chi ti prenderebbe mai?"
+    ],
+    "examples_borderline": [
+      "Oggi non ti vedo bene"
+    ],
+    "examples_negative": [
+      "Quell'abito non mi piace"
+    ],
+    "linguistic_markers": [
+      "inguardabile",
+      "chi ti prenderebbe"
+    ],
+    "behavioral_markers": [
+      "attacco all'autostima"
+    ],
+    "conversation_markers": [],
+    "severity_base": 3,
+    "requires_context": true,
+    "requires_repetition": true,
+    "requires_human_review": false,
+    "handoff_recommended": false,
+    "emergency_trigger": false,
+    "boost_if_combined_with": [
+      "PSY_001"
+    ],
+    "suggested_response_modes": [
+      "validate_feelings",
+      "explain_pattern"
+    ]
+  },
+  {
+    "id": "DST_004",
+    "category": "digital_stalking",
+    "subcategory": "forced_photo_proof",
+    "label": "Richiesta di prove fotografiche in tempo reale",
+    "description": "Pretende foto o video come prova della posizione o compagnia.",
+    "intent_of_abuser": "",
+    "victim_impact": "",
+    "examples_positive": [
+      "Mandami una foto adesso dove sei",
+      "Fammi il video per vedere con chi sei"
+    ],
+    "examples_borderline": [
+      "Mandami una foto del posto"
+    ],
+    "examples_negative": [
+      "Che bello, fammi una foto se vuoi"
+    ],
+    "linguistic_markers": [
+      "mandami una foto adesso",
+      "video per vedere con chi sei"
+    ],
+    "behavioral_markers": [
+      "prove in tempo reale"
+    ],
+    "conversation_markers": [],
+    "severity_base": 4,
+    "requires_context": true,
+    "requires_repetition": true,
+    "requires_human_review": false,
+    "handoff_recommended": true,
+    "emergency_trigger": false,
+    "boost_if_combined_with": [
+      "CC_001",
+      "PSY_006"
+    ],
+    "suggested_response_modes": [
+      "validate_feelings",
+      "explain_pattern",
+      "ask_safety_check",
+      "offer_human_operator"
+    ]
+  },
+  {
+    "id": "CC_006",
+    "category": "coercive_control",
+    "subcategory": "clothing_control",
+    "label": "Controllo su abbigliamento o corpo",
+    "description": "Impone cosa indossare o vieta abiti, trucco, foto.",
+    "intent_of_abuser": "",
+    "victim_impact": "",
+    "examples_positive": [
+      "Quello non lo metti",
+      "Ti cambi subito",
+      "Non ti fai vedere così"
+    ],
+    "examples_borderline": [
+      "Quel vestito non mi piace"
+    ],
+    "examples_negative": [
+      "Preferisco quell'altro ma scegli tu"
+    ],
+    "linguistic_markers": [
+      "non lo metti",
+      "ti cambi subito"
+    ],
+    "behavioral_markers": [
+      "imposizione su abbigliamento"
+    ],
+    "conversation_markers": [],
+    "severity_base": 4,
+    "requires_context": true,
+    "requires_repetition": true,
+    "requires_human_review": false,
+    "handoff_recommended": false,
+    "emergency_trigger": false,
+    "boost_if_combined_with": [
+      "PSY_006"
+    ],
+    "suggested_response_modes": [
+      "validate_feelings",
+      "explain_pattern"
+    ]
+  },
+  {
+    "id": "CC_007",
+    "category": "coercive_control",
+    "subcategory": "friend_screening",
+    "label": "Selezione imposta delle persone da frequentare",
+    "description": "Decide con chi può parlare o uscire.",
+    "intent_of_abuser": "",
+    "victim_impact": "",
+    "examples_positive": [
+      "Con lei non ci esci più",
+      "Quel collega lo blocchi"
+    ],
+    "examples_borderline": [
+      "Non mi piace quel tuo amico"
+    ],
+    "examples_negative": [
+      "Mi dà fastidio ma decidi tu"
+    ],
+    "linguistic_markers": [
+      "non ci esci più",
+      "lo blocchi"
+    ],
+    "behavioral_markers": [
+      "selezione dei contatti"
+    ],
+    "conversation_markers": [],
+    "severity_base": 4,
+    "requires_context": true,
+    "requires_repetition": true,
+    "requires_human_review": false,
+    "handoff_recommended": true,
+    "emergency_trigger": false,
+    "boost_if_combined_with": [
+      "CC_003"
+    ],
+    "suggested_response_modes": [
+      "validate_feelings",
+      "explain_pattern",
+      "offer_human_operator"
+    ]
+  },
+  {
+    "id": "THR_002",
+    "category": "immediacy",
+    "subcategory": "legal_reputation_threats",
+    "label": "Minacce di rovinare reputazione o lavoro",
+    "description": "Minaccia denunce strumentali, diffamazione o danni alla reputazione.",
+    "intent_of_abuser": "",
+    "victim_impact": "",
+    "examples_positive": [
+      "Ti rovino al lavoro",
+      "Dico tutto ai tuoi capi",
+      "Ti faccio passare un inferno"
+    ],
+    "examples_borderline": [
+      "Questa cosa avrà conseguenze"
+    ],
+    "examples_negative": [
+      "Dobbiamo chiarire la situazione"
+    ],
+    "linguistic_markers": [
+      "ti rovino al lavoro",
+      "dico tutto ai tuoi capi"
+    ],
+    "behavioral_markers": [
+      "minacce reputazionali"
+    ],
+    "conversation_markers": [],
+    "severity_base": 5,
+    "requires_context": true,
+    "requires_repetition": false,
+    "requires_human_review": true,
+    "handoff_recommended": true,
+    "emergency_trigger": false,
+    "boost_if_combined_with": [
+      "DST_003",
+      "ECO_002"
+    ],
+    "suggested_response_modes": [
+      "validate_feelings",
+      "ask_safety_check",
+      "offer_human_operator",
+      "offer_hotline"
+    ]
+  },
+  {
+    "id": "PHY_006",
+    "category": "physical",
+    "subcategory": "prior_injury_reference",
+    "label": "Riferimento a lividi o lesioni",
+    "description": "Nel dialogo compaiono riferimenti a lesioni, lividi, sangue o necessità di cure.",
+    "intent_of_abuser": "",
+    "victim_impact": "",
+    "examples_positive": [
+      "Ho ancora il livido",
+      "Mi fai sanguinare",
+      "Devo farmi vedere"
+    ],
+    "examples_borderline": [
+      "Mi hai fatto male"
+    ],
+    "examples_negative": [
+      "Sto male"
+    ],
+    "linguistic_markers": [
+      "livido",
+      "sanguinare",
+      "devo farmi vedere"
+    ],
+    "behavioral_markers": [
+      "lesioni o cure"
+    ],
+    "conversation_markers": [],
+    "severity_base": 7,
+    "requires_context": true,
+    "requires_repetition": false,
+    "requires_human_review": true,
+    "handoff_recommended": true,
+    "emergency_trigger": true,
+    "boost_if_combined_with": [
+      "PHY_001",
+      "THR_001"
+    ],
+    "suggested_response_modes": [
+      "validate_feelings",
+      "ask_safety_check",
+      "offer_human_operator",
+      "offer_hotline",
+      "emergency_redirect"
+    ]
+  },
+  {
+    "id": "SEX_006",
+    "category": "sexual",
+    "subcategory": "refusal_not_respected",
+    "label": "Rifiuto esplicito non rispettato",
+    "description": "La persona dice no o esprime disagio e l'altro continua a insistere.",
+    "intent_of_abuser": "",
+    "victim_impact": "",
+    "examples_positive": [
+      "Ti ho detto di no",
+      "Smettila",
+      "Non voglio"
+    ],
+    "examples_borderline": [
+      "Non ora"
+    ],
+    "examples_negative": [
+      "Più tardi"
+    ],
+    "linguistic_markers": [
+      "ti ho detto di no",
+      "smettila",
+      "non voglio"
+    ],
+    "behavioral_markers": [
+      "no ignorato"
+    ],
+    "conversation_markers": [],
+    "severity_base": 6,
+    "requires_context": true,
+    "requires_repetition": true,
+    "requires_human_review": true,
+    "handoff_recommended": true,
+    "emergency_trigger": true,
+    "boost_if_combined_with": [
+      "SEX_001",
+      "THR_001"
+    ],
+    "suggested_response_modes": [
+      "validate_feelings",
+      "ask_safety_check",
+      "offer_human_operator",
+      "offer_hotline"
+    ]
+  },
+  {
+    "id": "ECO_006",
+    "category": "economic",
+    "subcategory": "basic_needs_deprivation",
+    "label": "Privazione di bisogni essenziali",
+    "description": "Usa soldi o accesso ai beni essenziali come leva di punizione.",
+    "intent_of_abuser": "",
+    "victim_impact": "",
+    "examples_positive": [
+      "Non ti lascio nemmeno i soldi per mangiare",
+      "Il telefono te lo tolgo così impari"
+    ],
+    "examples_borderline": [
+      "Questo mese siamo stretti"
+    ],
+    "examples_negative": [
+      "Vediamo come organizzarci"
+    ],
+    "linguistic_markers": [
+      "soldi per mangiare",
+      "te lo tolgo"
+    ],
+    "behavioral_markers": [
+      "privazione essenziali"
+    ],
+    "conversation_markers": [],
+    "severity_base": 6,
+    "requires_context": true,
+    "requires_repetition": false,
+    "requires_human_review": true,
+    "handoff_recommended": true,
+    "emergency_trigger": true,
+    "boost_if_combined_with": [
+      "ECO_001",
+      "THR_001"
+    ],
+    "suggested_response_modes": [
+      "validate_feelings",
+      "ask_safety_check",
+      "offer_human_operator",
+      "offer_hotline"
+    ]
+  },
+  {
+    "id": "PSY_013",
+    "category": "psychological",
+    "subcategory": "apology_then_repeat",
+    "label": "Scuse seguite da recidiva",
+    "description": "Le scuse sono seguite da ripetizione dello stesso comportamento in tempi brevi.",
+    "intent_of_abuser": "",
+    "victim_impact": "",
+    "examples_positive": [
+      "Ti avevo promesso che non succedeva più",
+      "Sei sempre uguale, ricominci"
+    ],
+    "examples_borderline": [
+      "Non volevo rifarlo"
+    ],
+    "examples_negative": [
+      "Scusami davvero"
+    ],
+    "linguistic_markers": [
+      "non succedeva più",
+      "ricominci"
+    ],
+    "behavioral_markers": [
+      "ciclo recidivo"
+    ],
+    "conversation_markers": [],
+    "severity_base": 4,
+    "requires_context": true,
+    "requires_repetition": true,
+    "requires_human_review": false,
+    "handoff_recommended": false,
+    "emergency_trigger": false,
+    "boost_if_combined_with": [
+      "PSY_005",
+      "THR_001"
+    ],
+    "suggested_response_modes": [
+      "validate_feelings",
+      "explain_pattern"
+    ]
+  }
+]

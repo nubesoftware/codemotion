@@ -38,7 +38,7 @@ export default function LoginPage() {
       }}>
         <div style={{ textAlign: 'center', marginBottom: 32 }}>
           <ShieldCheck size={48} color="#8B5FBF" style={{ marginBottom: 12 }} />
-          <h1 style={{ fontSize: 24, fontWeight: 700, color: '#E8B4F8', margin: 0 }}>SafeChat AI</h1>
+          <h1 style={{ fontSize: 24, fontWeight: 700, color: '#E8B4F8', margin: 0 }}>Olga</h1>
           <p style={{ fontSize: 13, color: '#9B8BB0', marginTop: 4 }}>Admin Dashboard</p>
         </div>
 

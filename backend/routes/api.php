@@ -6,6 +6,7 @@ use App\Http\Controllers\Admin\AnalysisController;
 use App\Http\Controllers\Admin\UserController;
 use App\Http\Controllers\Admin\RiskPatternController;
 use App\Http\Controllers\Admin\AuditLogController;
+use App\Http\Controllers\Admin\SpecialistController;
 use Illuminate\Support\Facades\Route;
 
 Route::prefix('v1/admin')->group(function () {
@@ -31,5 +32,9 @@ Route::prefix('v1/admin')->group(function () {
         Route::get('/risk-patterns-export', [RiskPatternController::class, 'export']);
 
         Route::get('/audit-logs', [AuditLogController::class, 'index']);
+
+        Route::apiResource('/specialists', SpecialistController::class);
+        Route::put('/specialists/{id}/verify', [SpecialistController::class, 'verify']);
+        Route::get('/consultations', [SpecialistController::class, 'consultations']);
     });
 });

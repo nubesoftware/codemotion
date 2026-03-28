@@ -44,6 +44,20 @@ class WebhookProcessor
                         case 'image':
                             $extracted['image'] = ['id' => $msg['image']['id'] ?? ''];
                             break;
+                        case 'interactive':
+                            // Button reply or list reply
+                            $interactive = $msg['interactive'] ?? [];
+                            $interactiveType = $interactive['type'] ?? '';
+                            if ($interactiveType === 'button_reply') {
+                                $extracted['text'] = $interactive['button_reply']['id'] ?? '';
+                                $extracted['type'] = 'text'; // Normalize to text for routing
+                                $extracted['interactive_title'] = $interactive['button_reply']['title'] ?? '';
+                            } elseif ($interactiveType === 'list_reply') {
+                                $extracted['text'] = $interactive['list_reply']['id'] ?? '';
+                                $extracted['type'] = 'text'; // Normalize to text for routing
+                                $extracted['interactive_title'] = $interactive['list_reply']['title'] ?? '';
+                            }
+                            break;
                         case 'contacts':
                             $sharedContacts = [];
                             foreach ($msg['contacts'] ?? [] as $contact) {

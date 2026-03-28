@@ -7,6 +7,7 @@ import AnalysisDetailPage from './pages/AnalysisDetailPage';
 import UsersPage from './pages/UsersPage';
 import PatternsPage from './pages/PatternsPage';
 import AuditLogPage from './pages/AuditLogPage';
+import SpecialistsPage from './pages/SpecialistsPage';
 
 function PrivateRoute({ children }) {
   const token = localStorage.getItem('admin_token');
@@ -25,6 +26,7 @@ export default function App() {
           <Route path="users" element={<UsersPage />} />
           <Route path="patterns" element={<PatternsPage />} />
           <Route path="audit" element={<AuditLogPage />} />
+          <Route path="specialists" element={<SpecialistsPage />} />
         </Route>
       </Routes>
     </BrowserRouter>

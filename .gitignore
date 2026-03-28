@@ -11,8 +11,9 @@ Thumbs.db
 .env
 *.env.local
 
-# Archives
+# Archives & media
 *.zip
+*.mp4
 
 # Docs & design files (not needed in repo)
 docs/

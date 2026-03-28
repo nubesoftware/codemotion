@@ -33,3 +33,16 @@ export const riskPatterns = {
 export const auditLogs = {
   list: (params) => client.get('/audit-logs', { params }),
 };
+
+export const specialists = {
+  list: () => client.get('/specialists'),
+  get: (id) => client.get(`/specialists/${id}`),
+  create: (data) => client.post('/specialists', data),
+  update: (id, data) => client.put(`/specialists/${id}`, data),
+  delete: (id) => client.delete(`/specialists/${id}`),
+  verify: (id) => client.put(`/specialists/${id}/verify`),
+};
+
+export const consultations = {
+  list: (params) => client.get('/consultations', { params }),
+};

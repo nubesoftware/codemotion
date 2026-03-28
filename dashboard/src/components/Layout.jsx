@@ -1,11 +1,12 @@
 import { Outlet, NavLink, useNavigate } from 'react-router-dom';
-import { LayoutDashboard, FileSearch, Users, Shield, ScrollText, LogOut, ShieldCheck } from 'lucide-react';
+import { LayoutDashboard, FileSearch, Users, Shield, ScrollText, LogOut, ShieldCheck, Heart } from 'lucide-react';
 
 const navItems = [
   { to: '/', icon: LayoutDashboard, label: 'Dashboard' },
   { to: '/analyses', icon: FileSearch, label: 'Analisi' },
   { to: '/users', icon: Users, label: 'Utenti' },
   { to: '/patterns', icon: Shield, label: 'Pattern' },
+  { to: '/specialists', icon: Heart, label: 'Specialisti' },
   { to: '/audit', icon: ScrollText, label: 'Audit Log' },
 ];
 
@@ -31,7 +32,7 @@ export default function Layout() {
         {/* Logo */}
         <div style={{ display: 'flex', alignItems: 'center', gap: 10, marginBottom: 40, padding: '0 8px' }}>
           <ShieldCheck size={28} color="#8B5FBF" />
-          <span style={{ fontSize: 20, fontWeight: 700, color: '#E8B4F8' }}>SafeChat AI</span>
+          <span style={{ fontSize: 20, fontWeight: 700, color: '#E8B4F8' }}>Olga</span>
         </div>
 
         {/* Nav */}

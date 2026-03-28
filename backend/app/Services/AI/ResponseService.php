@@ -104,7 +104,7 @@ class ResponseService
             'high' => 'Alto', 'critical' => 'Critico', default => 'N/D',
         };
 
-        $parts = ["*Report SafeChat AI*\n"];
+        $parts = ["*Report Olga*\n"];
         $parts[] = "Livello di rischio: *{$levelLabel}* ({$scoringResult['score']} punti)\n";
 
         if ($type === 'full' && !empty($scoringResult['matched_patterns'])) {
@@ -114,7 +114,7 @@ class ResponseService
             }
         }
 
-        $parts[] = "\n_Questo report e' stato generato da SafeChat AI, uno strumento di supporto. Non costituisce una diagnosi._";
+        $parts[] = "\n_Questo report e' stato generato da Olga, uno strumento di supporto. Non costituisce una diagnosi._";
 
         return implode("\n", $parts);
     }
